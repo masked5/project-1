@@ -1,27 +1,30 @@
-# College Website
+# CSE Department Website
 
-A responsive College Website developed as a **team mini project** as part of the Bachelor of Engineering (Computer Science) curriculum. The project aims to provide students, faculty, and visitors with easy access to academic and institutional information through a clean and user-friendly interface.
-
-## Project Overview
-
-The website includes multiple pages such as Home, About, Departments, Courses, Faculty, Admissions, and Contact, providing essential information about the institution.
+A full-stack web application developed as a **team mini project** for the Department of Computer Science and Engineering. The platform provides students, faculty, and visitors with easy access to academic information, department updates, placements, research activities, admissions, and notices through a modern web interface.
 
 ## Features
 
-- Responsive user interface
-- Department and course information
-- Faculty details
+- Responsive React-based user interface
+- Secure user authentication using JWT
+- Protected routes for authorized access
+- Department information and faculty profiles
+- Courses and curriculum details
 - Admission information
-- Events and announcements
-- Contact page
-- Mobile-friendly design
+- Placement updates
+- Research section
+- Notices and announcements
+- Contact and navigation system
 
-## Technologies Used
+## Tech Stack
 
 ### Frontend
+- React.js
+- Vite
 - HTML5
 - CSS3
 - JavaScript
+- React Router DOM
+- Axios
 
 ### Backend
 - Node.js
@@ -29,48 +32,70 @@ The website includes multiple pages such as Home, About, Departments, Courses, F
 
 ### Database
 - MongoDB
+- Mongoose
 
-### Tools
-- Git
-- GitHub
-- Visual Studio Code
+### Security
+- JSON Web Token (JWT)
+- bcrypt Password Hashing
+- Helmet
+- CORS
 
-## My Contribution
+## Project Structure
 
-As a team member, I contributed to:
-- Frontend development
-- Backend integration
-- Database connectivity
-- UI improvements
-- Testing and debugging
+```
+client/
+    src/
+    public/
+
+server/
+    config/
+    controllers/
+    middleware/
+    models/
+    routes/
+```
 
 ## Installation
 
+### Clone Repository
+
 ```bash
-git clone https://github.com/yourusername/college-website.git
-cd college-website
+git clone https://github.com/yourusername/cse-department-website.git
+```
+
+### Install Frontend
+
+```bash
+cd client
 npm install
-npm start
+npm run dev
 ```
 
-Open your browser at:
+### Install Backend
 
+```bash
+cd ../server
+npm install
+node index.js
 ```
-http://localhost:3000
-```
 
-## Future Enhancements
+## My Contribution
 
-- Student Portal
-- Faculty Login
+As a team member, I contributed to the development of the application by working on frontend components, backend integration, database connectivity, testing, and debugging.
+
+## Future Improvements
+
 - Admin Dashboard
-- Online Admission System
-- Event Registration
-- Notice Management
+- Student Portal
+- Faculty Portal
+- Event Management
+- Online Admission Portal
+- File Upload Support
+- Role-Based Access Control
 
-## Team Project
+## Academic Project
 
-This project was developed collaboratively as a mini project for academic purposes.
+This project was developed as a team mini project for academic purposes.
 
 ## Author
 
